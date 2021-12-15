@@ -8,8 +8,12 @@
 
 # Apache Server Configuration 
 ## Copy the following to the bottom of /etc/apache2/apache2.conf 
-<Directory /home/ubuntu/IT490-Project/LibLibSite>
-        Options Indexes FollowSymLinks
-        AllowOverride None
-        Require all granted
-</Directory>
+`<Directory /home/**[username]**/IT490-Project/LibLibSite>`
+
+`Options Indexes FollowSymLinks`
+
+`AllowOverride None`
+
+`Require all granted`
+
+`</Directory>`
