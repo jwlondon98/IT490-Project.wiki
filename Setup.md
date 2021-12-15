@@ -7,13 +7,4 @@
 * sudo apt-get install openssl -y
 
 # Apache Server Configuration 
-## Copy the following to the bottom of /etc/apache2/apache2.conf 
-`<Directory /home/**[username]**/IT490-Project/LibLibSite>`
-
-`Options Indexes FollowSymLinks`
-
-`AllowOverride None`
-
-`Require all granted`
-
-`</Directory>`
+* https://askubuntu.com/questions/337874/change-apache-document-root-folder-to-secondary-hard-drive
