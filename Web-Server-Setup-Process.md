@@ -30,4 +30,6 @@ Make sure VirtualHost port is 443 for https.
 ## Setting up SSL:
 [This link was used for help with setting up SSL](https://www.digitalocean.com/community/tutorials/how-to-create-a-self-signed-ssl-certificate-for-apache-in-ubuntu-16-04)
 
-
+# Running Apache:
+- sudo service apache2 start
+- go to https://localhost/index.php to view site with ssl connection
